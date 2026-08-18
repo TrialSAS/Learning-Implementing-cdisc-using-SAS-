@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_macro_make_sdtm_dy",
+  "source_file": "Program/make_sdtm_dy.sas",
+  "source_blob_sha": "74b24302bde2f200aee19e34cf7c701a723ad596",
+  "source_commit": "d0c429f9a16898639a06c259bbb09bfb09974de9",
+  "notes": "LB.sas calls this macro as %make_sdtm_dy(date=lbdtc) after merging RFSTDTC in from target.dm, but ships no standalone caller. This bundle reproduces that exact call site (refdate=rfstdtc, date=lbdtc) against a 4-row mock dataset covering a lab date before, on, and after the reference start date. Confirmed correct SDTM DY semantics: the pre-reference date yields a missing LBDY (SDTM has no day 0), the reference-date row yields LBDY=1, later dates count up from there. The macro body is byte-identical to the source file; only the caller and mock data are new."
+}

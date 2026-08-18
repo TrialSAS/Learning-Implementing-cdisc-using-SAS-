@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_labs",
+  "source_file": "Program/labs.sas",
+  "source_blob_sha": "18100d60fd8af420555a5d2ef8b182798edbc419",
+  "source_commit": "d0c429f9a16898639a06c259bbb09bfb09974de9",
+  "notes": "Builds the source.labs SDTM-source dataset using a 72-row excerpt of the repo's own inline DATALINES (subjects 101-102, the same synthetic CDISC pilot/teaching data used throughout this repo) -- chosen because it covers all three LBCAT categories (HEMATOLOGY, CHEMISTRY, URINALYSIS) the original 336-row script exercises. Only changes: trimmed to a representative excerpt of the source's own rows, dropped the %include of common.sas in favor of a local WORK-backed libname, and appended a PROC FREQ panel-count summary. INPUT statement, labels, formats, and every data value kept are unchanged from the source."
+}

@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_dosing",
+  "source_file": "Program/dosing.sas",
+  "source_blob_sha": "64a7a7d425eba68d1dba89206233f7cb907c0a89",
+  "source_commit": "d0c429f9a16898639a06c259bbb09bfb09974de9",
+  "notes": "Builds the source.dosing SDTM-source dataset (84 obs) from the repo's own inline DATALINES (subjects 101-712, the well-known synthetic CDISC pilot/teaching data used throughout this repo). Only change: the hardcoded Windows libname (D:\\SASShare\\...) was redirected to a local WORK-backed libname so the script runs unmodified elsewhere; a PROC MEANS was appended to the original's PROC CONTENTS for a more informative captured result. All variable names, labels, and data values are unchanged from the source."
+}

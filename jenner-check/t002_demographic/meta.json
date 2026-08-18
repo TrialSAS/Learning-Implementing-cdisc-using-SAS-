@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_demographic",
+  "source_file": "Program/demographic.sas",
+  "source_blob_sha": "8309cbc4c31939ceb2128d29174fbbe7dcacfebc",
+  "source_commit": "d0c429f9a16898639a06c259bbb09bfb09974de9",
+  "notes": "Builds the source.demographic SDTM-source dataset (60 obs) using the repo's own PROC FORMAT value labels and inline DATALINES (subjects 101-712, the same synthetic CDISC pilot/teaching data used throughout this repo). Only change: the hardcoded Windows libname was redirected to a local WORK-backed libname; a PROC FREQ (treatment by gender) was appended for a more informative captured result. All format definitions, variable names/labels, and data values are unchanged from the source."
+}
