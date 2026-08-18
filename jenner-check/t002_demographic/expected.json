@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-18T04:35:00Z",
+  "_captured_run_id": "r_021dcd8fbba3471aada371b0280ee54e",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: FORMAT trt defined (2 ranges).",
+    "NOTE: FORMAT gender defined (3 ranges).",
+    "NOTE: Read 60 rows from DATALINES.",
+    "NOTE: Wrote source.demographic (60 rows, 10 columns)."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_macro_make_dtc_date",
+  "source_file": "Program/make_dtc_date.sas",
+  "source_blob_sha": "e0b91bd9c6f8187881694708b7824c21c54931fb",
+  "source_commit": "d0c429f9a16898639a06c259bbb09bfb09974de9",
+  "notes": "The repo ships %make_dtc_date as a standalone macro definition with no caller (used by DM.sas/LB.sas for RFXSTDTC/RFXENDTC/BRTHDTC/LBDTC). This bundle is a 5-line caller written against a small mock visit-date dataset (full date+time, date-only, month-only, fully missing) to exercise the macro's partial-precision ISO 8601 branch logic, which is exactly the ambiguity DM.sas/LB.sas rely on it to resolve. The macro body is byte-identical to the source file; only the caller and mock data are new."
+}

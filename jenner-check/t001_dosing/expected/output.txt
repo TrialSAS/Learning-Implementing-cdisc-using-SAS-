@@ -1,0 +1,35 @@
+
+PROC CONTENTS
+-------------------------------------------------------------------------------
+
+Data Set Name: source.dosing
+Observations:  84
+Variables:     11
+
+Variables (in alphabetical order):
+
+  #  Variable   Type    Len  Format     Label
+---  ---------  ----  -----  ---------  ------------------------
+  1  dailydose   Num      8             Daily dose taken(pills)
+  2  enddd       Num      8             Day of End Dose
+  3  enddt       Num      8  MMDDYY10.  Dosing end date
+  4  endmm       Num      8             Month of End Dose
+  5  endyy       Num      8             Year of End Dose
+  6  startdd     Num      8             Day of Start Dose
+  7  startdt     Num      8  MMDDYY10.  Dosing start date
+  8  startmm     Num      8             Month of Start Dose
+  9  startyy     Num      8             Year of Start Dose
+ 10  subject     Num      8             Subject Number
+ 11  uniqueid   Char      8             Company Wide Subject 	ID
+
+-------------------------------------------------------------------------------
+
+                                     Dosing summary by daily dose (from dosing.sas)
+
+                                                  The MEANS Procedure
+
+ Variable   Label                          N           Mean        Minimum        Maximum
+ ----------------------------------------------------------------------------------------
+ dailydose  Daily dose taken(pills)       84      2.0476190      1.0000000      3.0000000
+ ----------------------------------------------------------------------------------------
+

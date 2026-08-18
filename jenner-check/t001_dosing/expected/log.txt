@@ -1,0 +1,16 @@
+NOTE: Option OBS changed to 100.
+NOTE: Library SOURCE uses 1 concatenated paths.
+NOTE: DATA source.dosing
+
+NOTE: Processing inline DATALINES (84 lines)
+
+NOTE: Read 84 rows from DATALINES.
+NOTE: Wrote source.dosing (84 rows, 11 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC CONTENTS data=source.dosing
+
+NOTE: PROC CONTENTS completed: 84 observations, 11 variables
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.

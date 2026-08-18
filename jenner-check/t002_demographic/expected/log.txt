@@ -1,0 +1,17 @@
+NOTE: Option OBS changed to 100.
+NOTE: Library SOURCE uses 1 concatenated paths.
+NOTE: PROC FORMAT library=WORK
+
+NOTE: FORMAT trt defined (2 ranges).
+NOTE: FORMAT gender defined (3 ranges).
+NOTE: DATA source.demographic
+
+NOTE: Processing inline DATALINES (60 lines)
+
+NOTE: Read 60 rows from DATALINES.
+NOTE: Wrote source.demographic (60 rows, 10 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.

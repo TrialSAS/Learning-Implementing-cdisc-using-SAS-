@@ -1,0 +1,16 @@
+                                       Treatment by gender (from demographic.sas)
+
+                                                   The FREQ Procedure
+
+Table of Treatment by Gender
+
+Frequency
+
+Treatment |     White |     Black |      Total
+----------+-----------+-----------+-----------
+Placebo   |        16 |        12 |         28
+----------+-----------+-----------+-----------
+Active    |        22 |         9 |         31
+----------+-----------+-----------+-----------
+Total     |        38 |        21 |         59
+
